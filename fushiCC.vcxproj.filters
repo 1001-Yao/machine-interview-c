@@ -15,7 +15,13 @@
     </Filter>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="main.c">
+    <ClCompile Include="反序数.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="xxx定理(模拟).c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="打印菱形.c">
       <Filter>源文件</Filter>
     </ClCompile>
   </ItemGroup>
