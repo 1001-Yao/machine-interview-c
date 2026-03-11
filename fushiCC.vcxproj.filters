@@ -13,16 +13,181 @@
       <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
       <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
     </Filter>
+    <Filter Include="源文件\上机复试题库复习题库">
+      <UniqueIdentifier>{2b82905b-dd74-4c81-be1c-5ddf57c54de2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\编程讲义指南题库">
+      <UniqueIdentifier>{15412e0b-6853-47c6-a4c8-baf8fb863c54}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="反序数.c">
-      <Filter>源文件</Filter>
+    <ClCompile Include="5个数求最值.c">
+      <Filter>源文件\编程讲义指南题库</Filter>
+    </ClCompile>
+    <ClCompile Include="16进制的简单运算.c">
+      <Filter>源文件\编程讲义指南题库</Filter>
     </ClCompile>
     <ClCompile Include="xxx定理(模拟).c">
-      <Filter>源文件</Filter>
+      <Filter>源文件\编程讲义指南题库</Filter>
     </ClCompile>
     <ClCompile Include="打印菱形.c">
-      <Filter>源文件</Filter>
+      <Filter>源文件\编程讲义指南题库</Filter>
+    </ClCompile>
+    <ClCompile Include="第二小整数.c">
+      <Filter>源文件\编程讲义指南题库</Filter>
+    </ClCompile>
+    <ClCompile Include="反序数.c">
+      <Filter>源文件\编程讲义指南题库</Filter>
+    </ClCompile>
+    <ClCompile Include="汉字统计.c">
+      <Filter>源文件\编程讲义指南题库</Filter>
+    </ClCompile>
+    <ClCompile Include="猴子吃桃.c">
+      <Filter>源文件\编程讲义指南题库</Filter>
+    </ClCompile>
+    <ClCompile Include="鸡兔同笼.c">
+      <Filter>源文件\编程讲义指南题库</Filter>
+    </ClCompile>
+    <ClCompile Include="交换输出.c">
+      <Filter>源文件\编程讲义指南题库</Filter>
+    </ClCompile>
+    <ClCompile Include="绝对值婴儿编程.c">
+      <Filter>源文件\编程讲义指南题库</Filter>
+    </ClCompile>
+    <ClCompile Include="开灯问题.c">
+      <Filter>源文件\编程讲义指南题库</Filter>
+    </ClCompile>
+    <ClCompile Include="开门人和关门人.c">
+      <Filter>源文件\编程讲义指南题库</Filter>
+    </ClCompile>
+    <ClCompile Include="兰州烧饼.c">
+      <Filter>源文件\编程讲义指南题库</Filter>
+    </ClCompile>
+    <ClCompile Include="偶数求和.c">
+      <Filter>源文件\编程讲义指南题库</Filter>
+    </ClCompile>
+    <ClCompile Include="奇偶位互换.c">
+      <Filter>源文件\编程讲义指南题库</Filter>
+    </ClCompile>
+    <ClCompile Include="首字母变大写.c">
+      <Filter>源文件\编程讲义指南题库</Filter>
+    </ClCompile>
+    <ClCompile Include="数值统计.c">
+      <Filter>源文件\编程讲义指南题库</Filter>
+    </ClCompile>
+    <ClCompile Include="水仙花数.c">
+      <Filter>源文件\编程讲义指南题库</Filter>
+    </ClCompile>
+    <ClCompile Include="素数回文.c">
+      <Filter>源文件\编程讲义指南题库</Filter>
+    </ClCompile>
+    <ClCompile Include="统计硬币.c">
+      <Filter>源文件\编程讲义指南题库</Filter>
+    </ClCompile>
+    <ClCompile Include="统计字符.c">
+      <Filter>源文件\编程讲义指南题库</Filter>
+    </ClCompile>
+    <ClCompile Include="完数.c">
+      <Filter>源文件\编程讲义指南题库</Filter>
+    </ClCompile>
+    <ClCompile Include="杨辉三角.c">
+      <Filter>源文件\编程讲义指南题库</Filter>
+    </ClCompile>
+    <ClCompile Include="字符串逆序输出.c">
+      <Filter>源文件\编程讲义指南题库</Filter>
+    </ClCompile>
+    <ClCompile Include="字符串替代.c">
+      <Filter>源文件\编程讲义指南题库</Filter>
+    </ClCompile>
+    <ClCompile Include="字母统计.c">
+      <Filter>源文件\编程讲义指南题库</Filter>
+    </ClCompile>
+    <ClCompile Include="数的按位输出.c">
+      <Filter>源文件\上机复试题库复习题库</Filter>
+    </ClCompile>
+    <ClCompile Include="整数各位的平均值.c">
+      <Filter>源文件\上机复试题库复习题库</Filter>
+    </ClCompile>
+    <ClCompile Include="斐波那契数列求解.c">
+      <Filter>源文件\上机复试题库复习题库</Filter>
+    </ClCompile>
+    <ClCompile Include="求N个数中最大值与最小值之差.c">
+      <Filter>源文件\上机复试题库复习题库</Filter>
+    </ClCompile>
+    <ClCompile Include="求二维数组的最大元素以及所在的行和列.c">
+      <Filter>源文件\上机复试题库复习题库</Filter>
+    </ClCompile>
+    <ClCompile Include="a中b的个数.c">
+      <Filter>源文件\上机复试题库复习题库</Filter>
+    </ClCompile>
+    <ClCompile Include="字符串中查找字符位置.c">
+      <Filter>源文件\上机复试题库复习题库</Filter>
+    </ClCompile>
+    <ClCompile Include="冒泡排序.c">
+      <Filter>源文件\上机复试题库复习题库</Filter>
+    </ClCompile>
+    <ClCompile Include="选择排序.c">
+      <Filter>源文件\上机复试题库复习题库</Filter>
+    </ClCompile>
+    <ClCompile Include="求特定因子的个数.c">
+      <Filter>源文件\上机复试题库复习题库</Filter>
+    </ClCompile>
+    <ClCompile Include="打印素数.c">
+      <Filter>源文件\上机复试题库复习题库</Filter>
+    </ClCompile>
+    <ClCompile Include="字符串中的字符排序.c">
+      <Filter>源文件\上机复试题库复习题库</Filter>
+    </ClCompile>
+    <ClCompile Include="三角函数.c">
+      <Filter>源文件\上机复试题库复习题库</Filter>
+    </ClCompile>
+    <ClCompile Include="10个整数的最大最小平均值问题.c">
+      <Filter>源文件\上机复试题库复习题库</Filter>
+    </ClCompile>
+    <ClCompile Include="合并有序数组.c">
+      <Filter>源文件\上机复试题库复习题库</Filter>
+    </ClCompile>
+    <ClCompile Include="对数组指定元素排序.c">
+      <Filter>源文件\上机复试题库复习题库</Filter>
+    </ClCompile>
+    <ClCompile Include="99乘法表.c">
+      <Filter>源文件\上机复试题库复习题库</Filter>
+    </ClCompile>
+    <ClCompile Include="求集合的交集.c">
+      <Filter>源文件\上机复试题库复习题库</Filter>
+    </ClCompile>
+    <ClCompile Include="求集合的并集.c">
+      <Filter>源文件\上机复试题库复习题库</Filter>
+    </ClCompile>
+    <ClCompile Include="统计N以内的完全平方数.c">
+      <Filter>源文件\上机复试题库复习题库</Filter>
+    </ClCompile>
+    <ClCompile Include="n位水仙花数.c">
+      <Filter>源文件\上机复试题库复习题库</Filter>
+    </ClCompile>
+    <ClCompile Include="字符加密.c">
+      <Filter>源文件\上机复试题库复习题库</Filter>
+    </ClCompile>
+    <ClCompile Include="矩阵转置.c">
+      <Filter>源文件\上机复试题库复习题库</Filter>
+    </ClCompile>
+    <ClCompile Include="亲密数Xxx%28失败%29.c">
+      <Filter>源文件\上机复试题库复习题库</Filter>
+    </ClCompile>
+    <ClCompile Include="数组去重.c">
+      <Filter>源文件\上机复试题库复习题库</Filter>
+    </ClCompile>
+    <ClCompile Include="判断素数.c">
+      <Filter>源文件\上机复试题库复习题库</Filter>
+    </ClCompile>
+    <ClCompile Include="偶数下标乘除奇数下标相加.c">
+      <Filter>源文件\上机复试题库复习题库</Filter>
+    </ClCompile>
+    <ClCompile Include="整数运算.c">
+      <Filter>源文件\上机复试题库复习题库</Filter>
+    </ClCompile>
+    <ClCompile Include="输出特殊整数.c">
+      <Filter>源文件\上机复试题库复习题库</Filter>
     </ClCompile>
   </ItemGroup>
 </Project>

@@ -1,28 +1,25 @@
-#define _CRT_SECURE_NO_WARNINGS
-
-#include<stdio.h>
-#include<string.h>
-#include<stdlib.h>
-int main() {
-	int n;
-	scanf("%d", &n);
-	int length = 2 * n + 1;
-	int map[15][15] = {" "};
-	for (int i = 0;i < length;i++) {
-		for (int j = 0;j < length;j++) {
-			if ((i + j) == n) {
-				map[i][j] = 0;
-			}
-		}
-	}
-	for (int i = 0;i < length;i++) {
-		for (int j = 0;j < length;j++) {
-			if (j == length) {
-				printf("\n");
-			}
-			printf("%d ", map[i][j]);
-		}
-	}
-	return 0;
-
-}
+//#define _CRT_SECURE_NO_WARNINGS
+//
+//#include<stdio.h>
+//int main() {
+//	int n, r;
+//	int temp;int i = 0;
+//	scanf("%d%d", &n, &r);
+//	char res[50];
+//	while (n) {
+//		temp = n % r;
+//		if (temp <= 9) {
+//			res[i] = temp + '0';
+//		}
+//		else if (temp >= 10) {
+//			res[i] = 'A' + (temp - 10);
+//		}
+//		i++;
+//		n /= r;
+//	}
+//	int j = 0;
+//	for (j = i - 1;j >= 0;j--) {
+//		printf("%c", res[j]);
+//	}
+//	return 0;
+//}
