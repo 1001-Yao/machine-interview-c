@@ -189,5 +189,17 @@
     <ClCompile Include="输出特殊整数.c">
       <Filter>源文件\上机复试题库复习题库</Filter>
     </ClCompile>
+    <ClCompile Include="掐头去尾求平均值.c">
+      <Filter>源文件\上机复试题库复习题库</Filter>
+    </ClCompile>
+    <ClCompile Include="逆序输出正整数和位数.c">
+      <Filter>源文件\上机复试题库复习题库</Filter>
+    </ClCompile>
+    <ClCompile Include="规格化二维数组.c">
+      <Filter>源文件\上机复试题库复习题库</Filter>
+    </ClCompile>
+    <ClCompile Include="最大约数.c">
+      <Filter>源文件\上机复试题库复习题库</Filter>
+    </ClCompile>
   </ItemGroup>
 </Project>
