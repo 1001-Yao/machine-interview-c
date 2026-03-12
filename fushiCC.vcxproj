@@ -24,6 +24,7 @@
     <ClCompile Include="5个数求最值.c" />
     <ClCompile Include="99乘法表.c" />
     <ClCompile Include="a中b的个数.c" />
+    <ClCompile Include="K以内最大的10个能被13或17整除的自然数之和.c" />
     <ClCompile Include="n位水仙花数.c" />
     <ClCompile Include="xxx定理(模拟).c" />
     <ClCompile Include="三角函数.c" />
@@ -66,10 +67,12 @@
     <ClCompile Include="猴子吃桃.c" />
     <ClCompile Include="矩阵转置.c" />
     <ClCompile Include="统计N以内的完全平方数.c" />
+    <ClCompile Include="被n整除的数.c" />
     <ClCompile Include="规格化二维数组.c" />
     <ClCompile Include="输出特殊整数.c" />
     <ClCompile Include="逆序输出正整数和位数.c" />
     <ClCompile Include="选择排序.c" />
+    <ClCompile Include="顺序查找.c" />
     <ClCompile Include="首字母变大写.c" />
     <ClCompile Include="水仙花数.c" />
     <ClCompile Include="汉字统计.c" />
