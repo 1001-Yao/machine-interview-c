@@ -210,5 +210,20 @@
     <ClCompile Include="K以内最大的10个能被13或17整除的自然数之和.c">
       <Filter>源文件\上机复试题库复习题库</Filter>
     </ClCompile>
+    <ClCompile Include="判断某日在此年的第几天.c">
+      <Filter>源文件\上机复试题库复习题库</Filter>
+    </ClCompile>
+    <ClCompile Include="日期比较.c">
+      <Filter>源文件\上机复试题库复习题库</Filter>
+    </ClCompile>
+    <ClCompile Include="贪心找最少零钱.c">
+      <Filter>源文件\上机复试题库复习题库</Filter>
+    </ClCompile>
+    <ClCompile Include="电文加密.c">
+      <Filter>源文件\上机复试题库复习题库</Filter>
+    </ClCompile>
+    <ClCompile Include="多少种解决方案.c">
+      <Filter>源文件\上机复试题库复习题库</Filter>
+    </ClCompile>
   </ItemGroup>
 </Project>

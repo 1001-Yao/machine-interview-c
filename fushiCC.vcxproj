@@ -34,7 +34,9 @@
     <ClCompile Include="交换输出.c" />
     <ClCompile Include="偶数求和.c" />
     <ClCompile Include="冒泡排序.c" />
+    <ClCompile Include="判断某日在此年的第几天.c" />
     <ClCompile Include="判断素数.c" />
+    <ClCompile Include="多少种解决方案.c" />
     <ClCompile Include="字符加密.c" />
     <ClCompile Include="对数组指定元素排序.c" />
     <ClCompile Include="掐头去尾求平均值.c" />
@@ -57,6 +59,7 @@
     <ClCompile Include="整数各位的平均值.c" />
     <ClCompile Include="整数运算.c" />
     <ClCompile Include="斐波那契数列求解.c" />
+    <ClCompile Include="日期比较.c" />
     <ClCompile Include="最大约数.c" />
     <ClCompile Include="杨辉三角.c" />
     <ClCompile Include="求N个数中最大值与最小值之差.c" />
@@ -65,10 +68,12 @@
     <ClCompile Include="求集合的交集.c" />
     <ClCompile Include="求集合的并集.c" />
     <ClCompile Include="猴子吃桃.c" />
+    <ClCompile Include="电文加密.c" />
     <ClCompile Include="矩阵转置.c" />
     <ClCompile Include="统计N以内的完全平方数.c" />
     <ClCompile Include="被n整除的数.c" />
     <ClCompile Include="规格化二维数组.c" />
+    <ClCompile Include="贪心找最少零钱.c" />
     <ClCompile Include="输出特殊整数.c" />
     <ClCompile Include="逆序输出正整数和位数.c" />
     <ClCompile Include="选择排序.c" />

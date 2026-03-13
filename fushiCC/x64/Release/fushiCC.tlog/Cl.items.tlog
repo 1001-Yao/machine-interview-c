@@ -13,7 +13,9 @@ C:\Users\姚国庆\source\repos\fushiCC\兰州烧饼.c;C:\Users\姚国庆\source
 C:\Users\姚国庆\source\repos\fushiCC\交换输出.c;C:\Users\姚国庆\source\repos\fushiCC\fushiCC\x64\Release\交换输出.obj
 C:\Users\姚国庆\source\repos\fushiCC\偶数求和.c;C:\Users\姚国庆\source\repos\fushiCC\fushiCC\x64\Release\偶数求和.obj
 C:\Users\姚国庆\source\repos\fushiCC\冒泡排序.c;C:\Users\姚国庆\source\repos\fushiCC\fushiCC\x64\Release\冒泡排序.obj
+C:\Users\姚国庆\source\repos\fushiCC\判断某日在此年的第几天.c;C:\Users\姚国庆\source\repos\fushiCC\fushiCC\x64\Release\判断某日在此年的第几天.obj
 C:\Users\姚国庆\source\repos\fushiCC\判断素数.c;C:\Users\姚国庆\source\repos\fushiCC\fushiCC\x64\Release\判断素数.obj
+C:\Users\姚国庆\source\repos\fushiCC\多少种解决方案.c;C:\Users\姚国庆\source\repos\fushiCC\fushiCC\x64\Release\多少种解决方案.obj
 C:\Users\姚国庆\source\repos\fushiCC\字符加密.c;C:\Users\姚国庆\source\repos\fushiCC\fushiCC\x64\Release\字符加密.obj
 C:\Users\姚国庆\source\repos\fushiCC\对数组指定元素排序.c;C:\Users\姚国庆\source\repos\fushiCC\fushiCC\x64\Release\对数组指定元素排序.obj
 C:\Users\姚国庆\source\repos\fushiCC\掐头去尾求平均值.c;C:\Users\姚国庆\source\repos\fushiCC\fushiCC\x64\Release\掐头去尾求平均值.obj
@@ -36,6 +38,7 @@ C:\Users\姚国庆\source\repos\fushiCC\数组去重.c;C:\Users\姚国庆\source
 C:\Users\姚国庆\source\repos\fushiCC\整数各位的平均值.c;C:\Users\姚国庆\source\repos\fushiCC\fushiCC\x64\Release\整数各位的平均值.obj
 C:\Users\姚国庆\source\repos\fushiCC\整数运算.c;C:\Users\姚国庆\source\repos\fushiCC\fushiCC\x64\Release\整数运算.obj
 C:\Users\姚国庆\source\repos\fushiCC\斐波那契数列求解.c;C:\Users\姚国庆\source\repos\fushiCC\fushiCC\x64\Release\斐波那契数列求解.obj
+C:\Users\姚国庆\source\repos\fushiCC\日期比较.c;C:\Users\姚国庆\source\repos\fushiCC\fushiCC\x64\Release\日期比较.obj
 C:\Users\姚国庆\source\repos\fushiCC\最大约数.c;C:\Users\姚国庆\source\repos\fushiCC\fushiCC\x64\Release\最大约数.obj
 C:\Users\姚国庆\source\repos\fushiCC\杨辉三角.c;C:\Users\姚国庆\source\repos\fushiCC\fushiCC\x64\Release\杨辉三角.obj
 C:\Users\姚国庆\source\repos\fushiCC\求N个数中最大值与最小值之差.c;C:\Users\姚国庆\source\repos\fushiCC\fushiCC\x64\Release\求N个数中最大值与最小值之差.obj
@@ -44,10 +47,12 @@ C:\Users\姚国庆\source\repos\fushiCC\求特定因子的个数.c;C:\Users\姚�
 C:\Users\姚国庆\source\repos\fushiCC\求集合的交集.c;C:\Users\姚国庆\source\repos\fushiCC\fushiCC\x64\Release\求集合的交集.obj
 C:\Users\姚国庆\source\repos\fushiCC\求集合的并集.c;C:\Users\姚国庆\source\repos\fushiCC\fushiCC\x64\Release\求集合的并集.obj
 C:\Users\姚国庆\source\repos\fushiCC\猴子吃桃.c;C:\Users\姚国庆\source\repos\fushiCC\fushiCC\x64\Release\猴子吃桃.obj
+C:\Users\姚国庆\source\repos\fushiCC\电文加密.c;C:\Users\姚国庆\source\repos\fushiCC\fushiCC\x64\Release\电文加密.obj
 C:\Users\姚国庆\source\repos\fushiCC\矩阵转置.c;C:\Users\姚国庆\source\repos\fushiCC\fushiCC\x64\Release\矩阵转置.obj
 C:\Users\姚国庆\source\repos\fushiCC\统计N以内的完全平方数.c;C:\Users\姚国庆\source\repos\fushiCC\fushiCC\x64\Release\统计N以内的完全平方数.obj
 C:\Users\姚国庆\source\repos\fushiCC\被n整除的数.c;C:\Users\姚国庆\source\repos\fushiCC\fushiCC\x64\Release\被n整除的数.obj
 C:\Users\姚国庆\source\repos\fushiCC\规格化二维数组.c;C:\Users\姚国庆\source\repos\fushiCC\fushiCC\x64\Release\规格化二维数组.obj
+C:\Users\姚国庆\source\repos\fushiCC\贪心找最少零钱.c;C:\Users\姚国庆\source\repos\fushiCC\fushiCC\x64\Release\贪心找最少零钱.obj
 C:\Users\姚国庆\source\repos\fushiCC\输出特殊整数.c;C:\Users\姚国庆\source\repos\fushiCC\fushiCC\x64\Release\输出特殊整数.obj
 C:\Users\姚国庆\source\repos\fushiCC\逆序输出正整数和位数.c;C:\Users\姚国庆\source\repos\fushiCC\fushiCC\x64\Release\逆序输出正整数和位数.obj
 C:\Users\姚国庆\source\repos\fushiCC\选择排序.c;C:\Users\姚国庆\source\repos\fushiCC\fushiCC\x64\Release\选择排序.obj
