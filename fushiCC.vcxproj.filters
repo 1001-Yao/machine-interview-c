@@ -225,5 +225,23 @@
     <ClCompile Include="多少种解决方案.c">
       <Filter>源文件\上机复试题库复习题库</Filter>
     </ClCompile>
+    <ClCompile Include="字符串比较.c">
+      <Filter>源文件\上机复试题库复习题库</Filter>
+    </ClCompile>
+    <ClCompile Include="拉格朗日多项式计算.c">
+      <Filter>源文件\上机复试题库复习题库</Filter>
+    </ClCompile>
+    <ClCompile Include="十进制转R进制.c">
+      <Filter>源文件\上机复试题库复习题库</Filter>
+    </ClCompile>
+    <ClCompile Include="孔融让梨.c">
+      <Filter>源文件\上机复试题库复习题库</Filter>
+    </ClCompile>
+    <ClCompile Include="学生成绩统计.c">
+      <Filter>源文件\上机复试题库复习题库</Filter>
+    </ClCompile>
+    <ClCompile Include="按公式计算函数值.c">
+      <Filter>源文件\上机复试题库复习题库</Filter>
+    </ClCompile>
   </ItemGroup>
 </Project>
