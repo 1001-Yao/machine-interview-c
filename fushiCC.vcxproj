@@ -22,6 +22,7 @@
     <ClCompile Include="10个整数的最大最小平均值问题.c" />
     <ClCompile Include="16进制的简单运算.c" />
     <ClCompile Include="5个数求最值.c" />
+    <ClCompile Include="7和11整除.c" />
     <ClCompile Include="99乘法表.c" />
     <ClCompile Include="a中b的个数.c" />
     <ClCompile Include="K以内最大的10个能被13或17整除的自然数之和.c" />
@@ -37,6 +38,7 @@
     <ClCompile Include="判断某日在此年的第几天.c" />
     <ClCompile Include="判断素数.c" />
     <ClCompile Include="十进制转R进制.c" />
+    <ClCompile Include="园的面积.c" />
     <ClCompile Include="多少种解决方案.c" />
     <ClCompile Include="孔融让梨.c" />
     <ClCompile Include="字符串比较.c" />
@@ -46,6 +48,7 @@
     <ClCompile Include="拉格朗日多项式计算.c" />
     <ClCompile Include="按公式计算函数值.c" />
     <ClCompile Include="掐头去尾求平均值.c" />
+    <ClCompile Include="提取奇位数.c" />
     <ClCompile Include="数的按位输出.c" />
     <ClCompile Include="反序数.c" />
     <ClCompile Include="合并有序数组.c" />
@@ -70,6 +73,7 @@
     <ClCompile Include="杨辉三角.c" />
     <ClCompile Include="求N个数中最大值与最小值之差.c" />
     <ClCompile Include="求二维数组的最大元素以及所在的行和列.c" />
+    <ClCompile Include="求单词数.c" />
     <ClCompile Include="求特定因子的个数.c" />
     <ClCompile Include="求集合的交集.c" />
     <ClCompile Include="求集合的并集.c" />
