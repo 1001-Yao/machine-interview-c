@@ -26,9 +26,11 @@
     <ClCompile Include="99乘法表.c" />
     <ClCompile Include="a中b的个数.c" />
     <ClCompile Include="K以内最大的10个能被13或17整除的自然数之和.c" />
+    <ClCompile Include="nXn矩阵.c" />
     <ClCompile Include="n位水仙花数.c" />
     <ClCompile Include="xxx定理(模拟).c" />
     <ClCompile Include="三角函数.c" />
+    <ClCompile Include="二维数组偏移.c" />
     <ClCompile Include="亲密数Xxx%28失败%29.c" />
     <ClCompile Include="偶数下标乘除奇数下标相加.c" />
     <ClCompile Include="兰州烧饼.c" />
@@ -65,6 +67,7 @@
     <ClCompile Include="打印菱形.c" />
     <ClCompile Include="数值统计.c" />
     <ClCompile Include="数组去重.c" />
+    <ClCompile Include="数组平移.c" />
     <ClCompile Include="整数各位的平均值.c" />
     <ClCompile Include="整数运算.c" />
     <ClCompile Include="斐波那契数列求解.c" />

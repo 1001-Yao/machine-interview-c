@@ -258,5 +258,14 @@
     <ClCompile Include="提取奇位数.c">
       <Filter>源文件\往年真题</Filter>
     </ClCompile>
+    <ClCompile Include="nXn矩阵.c">
+      <Filter>源文件\往年真题</Filter>
+    </ClCompile>
+    <ClCompile Include="数组平移.c">
+      <Filter>源文件\往年真题</Filter>
+    </ClCompile>
+    <ClCompile Include="二维数组偏移.c">
+      <Filter>源文件\往年真题</Filter>
+    </ClCompile>
   </ItemGroup>
 </Project>

@@ -1,3 +1,3 @@
-﻿  提取奇位数.c
-C:\Users\姚国庆\source\repos\fushiCC\提取奇位数.c(9,10): warning C4101: “c”: 未引用的局部变量
+﻿  二维数组偏移.c
+C:\Users\姚国庆\source\repos\fushiCC\二维数组偏移.c(16,18): warning C4101: “k”: 未引用的局部变量
   fushiCC.vcxproj -> C:\Users\姚国庆\source\repos\fushiCC\x64\Debug\fushiCC.exe
